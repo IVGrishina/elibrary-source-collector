@@ -51,7 +51,7 @@ python app.py
 
 **1. Поиск источников в eLIBRARY.RU — подборка по теме, 1000 публикаций**
 
-![Подборка eLIBRARY: 1000 из 1000 публикаций](screenshots/01-search/03-search-elibrary.png)
+![Подборка eLIBRARY: 1000 из 1000 публикаций](screenshots/01-search/01-search-elibrary.png)
 
 **2. Страницы результата сохраняются стандартно: Ctrl+S → «Веб-страница, полностью»**
 
